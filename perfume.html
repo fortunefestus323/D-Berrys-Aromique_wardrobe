@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume Collection | D'Berrys Aromique & Wardrobe</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #000 60%, #FFD700 100%);
+            min-height: 100vh;
+        }
+        .perfume-header {
+            background: rgba(255,255,255,0.08);
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+            padding: 32px 0 16px 0;
+            margin-bottom: 32px;
+        }
+        .product-card img {
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px 12px 0 0;
+        }
+        .product-card {
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+            transition: transform 0.15s;
+            background: #fff;
+        }
+        .product-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+        }
+        .btn-warning {
+            font-weight: bold;
+            border-radius: 30px;
+        }
+        .card-title, .card-text {
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="images/D'Berrys logo.jpg" width="40" height="40" style="border-radius:50%;margin-right:10px;">
+                <span style="color:#FFD700;font-family:'Times New Roman',Times,serif;">D'Berrys Perfumes</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door-fill"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html"><i class="bi bi-bag"></i> Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html"><i class="bi bi-cart"></i> Cart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><i class="bi bi-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="perfume-header text-center my-4">
+        <h1 class="display-5 fw-bold" style="color:#FFD700;font-family:'Times New Roman',Times,serif;">Perfume Collection</h1>
+        <p class="lead text-light">Discover our exclusive range of perfumes and add your favorites to the cart!</p>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="row g-4">
+                <!-- Product Card 1 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/19fe3dcc-35bc-44d6-9d0a-1c4a9a3d71f1.jpeg" class="card-img-top" alt="Perfume 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Riggs London</h5>
+                            <p class="card-text">A luxurious blend of oud and spices for a bold, lasting impression.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦30,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Armaf Club De Nuit Milestone Men Parfum Spray 3_6 Oz 105 Ml In Sealed Box.jpeg" class="card-img-top" alt="Perfume 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Amarf Club</h5>
+                            <p class="card-text">Sweet floral notes with a hint of berries for a fresh, feminine scent.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦22,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/b6a68773-6c0e-46b4-96b2-b23b40bdc8a3.jpeg" class="card-img-top" alt="Perfume 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Citrus Fresh</h5>
+                            <p class="card-text">Invigorating citrus blend for a lively, energetic feel.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦18,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Top Creed Perfumes to Buy Now  _ Luxury Scents for Him & Her That Last All Day.jpeg" class="card-img-top" alt="Perfume 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Top Creed</h5>
+                            <p class="card-text">Deep creed and amber notes for a mysterious, alluring scent.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦25,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 5 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Dolce & Gabbana King K Men Parfum Spray 3_3 Oz In Box.jpeg" class="card-img-top" alt="Perfume 5">
+                        <div class="card-body">
+                            <h5 class="card-title">Vanilla Dream</h5>
+                            <p class="card-text">Warm vanilla and caramel for a sweet, comforting aroma.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦19,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 6 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Y By Yves Saint Laurent Eau De Parfum Intense Spray 3_3oz (100ml) For Men (1).jpeg" class="card-img-top" alt="Perfume 6">
+                        <div class="card-body">
+                            <h5 class="card-title">Aqua Marine</h5>
+                            <p class="card-text">Fresh aquatic notes for a clean, invigorating scent.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦17,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 7 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/For my Odogwu’s 🤭🤭.jpeg" class="card-img-top" alt="Perfume 7">
+                        <div class="card-body">
+                            <h5 class="card-title">Oriental Spice</h5>
+                            <p class="card-text">Exotic spices and woods for a rich, captivating fragrance.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦21,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 8 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Lattafa Khamrah Men Parfum Spray 3_4 Oz 100 Ml In Box.jpeg" class="card-img-top" alt="Perfume 8">
+                        <div class="card-body">
+                            <h5 class="card-title">Rose Petals</h5>
+                            <p class="card-text">Romantic rose notes for a soft, feminine touch.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦20,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 9 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/24k perfume series.jpeg" class="card-img-top" alt="Perfume 9">
+                        <div class="card-body">
+                            <h5 class="card-title">Woody Essence</h5>
+                            <p class="card-text">Earthy woods and herbs for a grounded, natural scent.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦23,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 10 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Fragrance World OPHYLIA (Фрагрансе Волд Офилия).jpeg" class="card-img-top" alt="Perfume 10">
+                        <div class="card-body">
+                            <h5 class="card-title">Amber Nights</h5>
+                            <p class="card-text">Warm amber and patchouli for a sensual evening scent.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦24,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 11 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Bentley Infinite Intense Men Parfum Spray 3_4 Oz In Sealed Box.jpeg" class="card-img-top" alt="Perfume 11">
+                        <div class="card-body">
+                            <h5 class="card-title">Coconut Breeze</h5>
+                            <p class="card-text">Tropical coconut and vanilla for a holiday vibe.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦16,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 12 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/MEN'S BEST SELLER BUNDLE.jpeg" class="card-img-top" alt="Perfume 12">
+                        <div class="card-body">
+                            <h5 class="card-title">Fresh Linen</h5>
+                            <p class="card-text">Clean, crisp notes for a refreshing everyday scent.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦15,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 13 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Dolce & Gabbana King K Men Cologne Spray 3_3 Oz In Box.jpeg" class="card-img-top" alt="Perfume 13">
+                        <div class="card-body">
+                            <h5 class="card-title">Spicy Leather</h5>
+                            <p class="card-text">Bold leather and spice for a confident, masculine scent.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦26,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 14 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/What’s fresh 💦.jpeg" class="card-img-top" alt="Perfume 14">
+                        <div class="card-body">
+                            <h5 class="card-title">Lavender Fields</h5>
+                            <p class="card-text">Soothing lavender for a calming, relaxing fragrance.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦17,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 15 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Zara Red Vanilla 90ml Fragrance Woman Eau De Toilette 3_0 Oz Limited Edition.jpeg" class="card-img-top" alt="Perfume 15">
+                        <div class="card-body">
+                            <h5 class="card-title">Jasmine Bliss</h5>
+                            <p class="card-text">Delicate jasmine for a soft, romantic scent.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦18,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 16 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/aa5bca75-d273-4a84-aa4e-9812bc82fa4c.jpeg" class="card-img-top" alt="Perfume 16">
+                        <div class="card-body">
+                            <h5 class="card-title">Minty Fresh</h5>
+                            <p class="card-text">Cool mint and herbs for a refreshing, clean scent.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦14,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+        </div>
+    </main>
+
+    <footer class="container py-4 mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <span style="color:#FFD700;">&copy; 2025 D'Berrys Aromique & Wardrobe</span>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="https://instagram.com/" class="me-3" target="_blank" style="color:#FFD700;font-size:1.5rem;"><i class="bi bi-instagram"></i></a>
+                <a href="https://wa.me/2348012345678" class="me-3" target="_blank" style="color:#25D366;font-size:1.5rem;"><i class="bi bi-whatsapp"></i></a>
+                <a href="https://tiktok.com/" class="me-3" target="_blank" style="color:#fff;font-size:1.5rem;"><i class="bi bi-tiktok"></i></a>
+                <a href="https://facebook.com/" target="_blank" style="color:#1877f3;font-size:1.5rem;"><i class="bi bi-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="bootstrap.min.js"></script>
+</body>
+</html>

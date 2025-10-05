@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoes Collection | D'Berrys Aromique & Wardrobe</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #000 60%, #FFD700 100%);
+            min-height: 100vh;
+        }
+        .shoes-header {
+            background: rgba(255,255,255,0.08);
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+            padding: 32px 0 16px 0;
+            margin-bottom: 32px;
+        }
+        .product-card img {
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px 12px 0 0;
+        }
+        .product-card {
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+            transition: transform 0.15s;
+            background: #fff;
+        }
+        .product-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+        }
+        .btn-warning {
+            font-weight: bold;
+            border-radius: 30px;
+        }
+        .card-title, .card-text {
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="images/D'Berrys logo.jpg" width="40" height="40" style="border-radius:50%;margin-right:10px;">
+                <span style="color:#FFD700;font-family:'Times New Roman',Times,serif;">D'Berrys Shoes</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door-fill"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html"><i class="bi bi-bag"></i> Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html"><i class="bi bi-cart"></i> Cart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><i class="bi bi-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="shoes-header text-center my-4">
+        <h1 class="display-5 fw-bold" style="color:#FFD700;font-family:'Times New Roman',Times,serif;">Shoes Collection</h1>
+        <p class="lead text-light">Explore our stylish shoes and add your favorites to the cart!</p>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="row g-4">
+                <!-- Product Card 1 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/2025 height increasing pointy derby shoes are not just a fashion statement, but a game-changer! 🏆✨….jpeg" class="card-img-top" alt="Shoes 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Derby Shoes</h5>
+                            <p class="card-text">Classic derby shoes for formal and business occasions.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦18,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Kahki Chunky High Heel Sandals - Black _ US8.jpeg" class="card-img-top" alt="Shoes 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Heels</h5>
+                            <p class="card-text">Elegant high heels for parties and special events.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦15,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Naked Wolfe Sizes 40-44 Available in Sizes 36-41….jpeg" class="card-img-top" alt="Shoes 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Sneakers</h5>
+                            <p class="card-text">Trendy sneakers for a sporty and casual look.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦13,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/A Glamorous Black Tie and Gold South African Vineyard Wedding _ Love My Dress®, UK Wedding Blog, Podcast, Directory & Shop.jpeg" class="card-img-top" alt="Shoes 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Sandals</h5>
+                            <p class="card-text">Comfortable sandals for everyday wear.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦9,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 5 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Blue Pure Black Custom Air Force 1.jpeg" class="card-img-top" alt="Shoes 5">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Loafers</h5>
+                            <p class="card-text">Stylish loafers for a smart-casual look.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦14,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 6 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Sandalias que entran perfecto en tu plan de ir a pueblear.jpeg" class="card-img-top" alt="Shoes 6">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Flats</h5>
+                            <p class="card-text">Chic and comfy flats for all-day comfort.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦8,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 7 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/_3.jpeg" class="card-img-top" alt="Shoes 7">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Boots</h5>
+                            <p class="card-text">Durable boots for outdoor and rugged style.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦20,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 8 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Emilia ~ Lightweight Stretch Sandals - Salmon _ 5.jpeg" class="card-img-top" alt="Shoes 8">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Wedges</h5>
+                            <p class="card-text">Fashionable wedges for a chic look.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦12,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 9 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/cc256d9e-c200-4e28-bb49-a656c65ef37e.jpeg" class="card-img-top" alt="Shoes 9">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Slippers</h5>
+                            <p class="card-text">Comfortable slippers for home and casual outings.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦6,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 10 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Custom Air Force 1 Pink Black Swoosh.jpeg" class="card-img-top" alt="Shoes 10">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Sneakers</h5>
+                            <p class="card-text">Trendy sneakers for a sporty and casual look.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦13,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 11 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/9f87e912-9119-41eb-afd8-71fc321c9fc8.jpeg" class="card-img-top" alt="Shoes 11">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Moccasins</h5>
+                            <p class="card-text">Classic moccasins for a timeless look.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦11,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 12 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/2bd696ca-300b-4943-a528-6e2f8a6151a1.jpeg" class="card-img-top" alt="Shoes 12">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Pumps</h5>
+                            <p class="card-text">Elegant pumps for work and formal events.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦14,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 13 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Nike Air Max 90 White on White.jpeg" class="card-img-top" alt="Shoes 13">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Canvas Shoes</h5>
+                            <p class="card-text">Lightweight canvas shoes for everyday comfort.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦8,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 14 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/8160a1c3-3ecc-410b-955d-9b918f364016.jpeg" class="card-img-top" alt="Shoes 14">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Ankle Boots</h5>
+                            <p class="card-text">Stylish ankle boots for a fashionable look.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦16,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 15 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/3c06ff6d-5560-4cbf-9879-548940395100.jpeg" class="card-img-top" alt="Shoes 15">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Dress Shoes</h5>
+                            <p class="card-text">Perfect dress shoes for formal occasions.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦17,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 16 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Amy Trendy Orthopedic Sneakers.jpeg" class="card-img-top" alt="Shoes 16">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Mules</h5>
+                            <p class="card-text">Trendy mules for a chic and comfortable style.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦10,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 17 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/men fashion, sneaker Louis Vuitton.jpeg" class="card-img-top" alt="Shoes 17">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Trainers</h5>
+                            <p class="card-text">Sporty trainers for running and gym sessions.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦12,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 18 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/13 Zapatos supercómodos y perfectos para llevar a la oficina y verte increíble.jpeg" class="card-img-top" alt="Shoes 18">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Espadrilles</h5>
+                            <p class="card-text">Light and comfy espadrilles for summer days.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦9,000</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 19 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/a440764f-a9c6-41d8-9d63-6c7471ee6c4a.jpeg" class="card-img-top" alt="Shoes 19">
+                        <div class="card-body">
+                            <h5 class="card-title">Men's Flip Flops</h5>
+                            <p class="card-text">Easy flip flops for beach and casual wear.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦5,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 20 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/Platform Slip-On Orthopedic Sneakers 35$ TODAY ONLY.jpeg" class="card-img-top" alt="Shoes 20">
+                        <div class="card-body">
+                            <h5 class="card-title">Ladies' Ballet Flats</h5>
+                            <p class="card-text">Classic ballet flats for a timeless look.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold" style="color:#FFD700;">₦8,500</span>
+                                <a href="cart.html" class="btn btn-warning btn-sm">Add to Cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="container py-4 mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <span style="color:#FFD700;">&copy; 2025 D'Berrys Aromique & Wardrobe</span>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="https://instagram.com/" class="me-3" target="_blank" style="color:#FFD700;font-size:1.5rem;"><i class="bi bi-instagram"></i></a>
+                <a href="https://wa.me/2348012345678" class="me-3" target="_blank" style="color:#25D366;font-size:1.5rem;"><i class="bi bi-whatsapp"></i></a>
+                <a href="https://tiktok.com/" class="me-3" target="_blank" style="color:#fff;font-size:1.5rem;"><i class="bi bi-tiktok"></i></a>
+                <a href="https://facebook.com/" target="_blank" style="color:#1877f3;font-size:1.5rem;"><i class="bi bi-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="bootstrap.min.js"></script>
+</body>
+</html>

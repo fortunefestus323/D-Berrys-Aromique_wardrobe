@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs | D'Berrys Aromique & Wardrobe</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #000 60%, #FFD700 100%);
+            min-height: 100vh;
+        }
+        .faq-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: rgba(255,255,255,0.10);
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+            padding: 32px 28px;
+            color: black;
+        }
+        .faq-title {
+            color: #FFD700;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bold;
+        }
+        .accordion-button {
+            background: #222;
+            color: #FFD700;
+            font-weight: bold;
+        }
+        .accordion-button:not(.collapsed) {
+            background: #FFD700;
+            color: #000;
+        }
+        .accordion-body {
+            background: rgba(0,0,0,0.12);
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <br>
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="D'Berrys logo.jpg" width="40" height="40" style="border-radius:50%;margin-right:10px;">
+                <span style="color:#FFD700;font-family:'Times New Roman',Times,serif;">D'Berrys FAQs</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door-fill"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html"><i class="bi bi-bag"></i> Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html"><i class="bi bi-cart"></i> Cart</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="FAQ'S.html"><i class="bi bi-question-circle"></i> FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><i class="bi bi-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="faq-container">
+        <h1 class="faq-title mb-4">Frequently Asked Questions</h1>
+        <div class="accordion" id="faqAccordion">
+            <!-- FAQ 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq1-heading">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                        How do I place an order?
+                    </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" aria-labelledby="faq1-heading" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Browse our shop, add your favorite items to the cart, and proceed to checkout. Fill in your details and complete your payment to place your order.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq2-heading">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                        What payment methods do you accept?
+                    </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" aria-labelledby="faq2-heading" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        We accept bank transfers, debit/credit cards, and secure online payments. All transactions are encrypted for your safety.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq3-heading">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                        How long does delivery take?
+                    </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" aria-labelledby="faq3-heading" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Delivery within Abuja takes 1-2 business days. Nationwide delivery takes 3-5 business days. You will receive a tracking number once your order is shipped.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq4-heading">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                        Can I return or exchange an item?
+                    </button>
+                </h2>
+                <div id="faq4" class="accordion-collapse collapse" aria-labelledby="faq4-heading" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Yes! We offer easy returns and exchanges within 7 days of delivery, provided the item is unused and in its original packaging. Please contact us for assistance.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq5-heading">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                        How can I contact customer support?
+                    </button>
+                </h2>
+                <div id="faq5" class="accordion-collapse collapse" aria-labelledby="faq5-heading" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        You can reach us via email at <a href="mailto:deberryaromique@gmail.com" style="color:#FFD700;">deberryaromique@gmail.com</a>, call us at <a href="tel:+2348012345678" style="color:#FFD700;">+234 801 234 5678</a>, or use our <a href="contact.html" style="color:#FFD700;">contact page</a>.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 6 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq6-heading">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                        Are your products authentic?
+                    </button>
+                </h2>
+                <div id="faq6" class="accordion-collapse collapse" aria-labelledby="faq6-heading" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Absolutely! All our products are 100% authentic and sourced from trusted brands and suppliers.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container py-4 mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <span style="color:#FFD700;">&copy; 2025 D'Berrys Aromique & Wardrobe</span>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="https://instagram.com/" class="me-3" target="_blank" style="color:#FFD700;font-size:1.5rem;"><i class="bi bi-instagram"></i></a>
+                <a href="https://wa.me/2348012345678" class="me-3" target="_blank" style="color:#25D366;font-size:1.5rem;"><i class="bi bi-whatsapp"></i></a>
+                <a href="https://tiktok.com/" class="me-3" target="_blank" style="color:#fff;font-size:1.5rem;"><i class="bi bi-tiktok"></i></a>
+                <a href="https://facebook.com/" target="_blank" style="color:#1877f3;font-size:1.5rem;"><i class="bi bi-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="bootstrap.min.js"></script>
+</body>
+</html>

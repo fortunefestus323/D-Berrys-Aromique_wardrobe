@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume Details | D'Berrys Aromique & Wardrobe</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #000 60%, #FFD700 100%);
+            min-height: 100vh;
+        }
+        .product-details-card {
+            background: rgba(255,255,255,0.07);
+            border-radius: 24px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+            padding: 40px 24px;
+            margin-top: 48px;
+        }
+        .product-img {
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+            border: 2px solid #FFD700;
+            object-fit: cover;
+            width: 100%;
+            max-width: 350px;
+            height: 350px;
+            background: #fff;
+        }
+        .product-title {
+            color: #FFD700;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 2.2rem;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+        .product-price {
+            color: #fff;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+        .product-features li {
+            color: #fff;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+        .btn-warning {
+            border-radius: 30px;
+            font-weight: bold;
+        }
+        .back-link {
+            color: #FFD700;
+            text-decoration: underline;
+            margin-bottom: 24px;
+            display: inline-block;
+        }
+        .back-link:hover {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="shop.html" class="back-link"><i class="bi bi-arrow-left"></i> Back to Shop</a>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="product-details-card text-center">
+                    <img src="images/19fe3dcc-35bc-44d6-9d0a-1c4a9a3d71f1.jpeg" alt="Luxury Perfume" class="product-img mb-4">
+                    <h1 class="product-title">Luxury Perfume</h1>
+                    <div class="product-price">₦15,000</div>
+                    <p style="color:#fff;font-size:1.15rem;">Indulge in our exclusive range of perfumes, featuring captivating scents that leave a lasting impression wherever you go. Perfect for daily wear or special occasions.</p>
+                    <ul class="product-features list-unstyled text-start d-inline-block">
+                        <li><i class="bi bi-check-circle-fill" style="color:#FFD700;"></i> Long-lasting fragrance</li>
+                        <li><i class="bi bi-check-circle-fill" style="color:#FFD700;"></i> Elegant bottle design</li>
+                        <li><i class="bi bi-check-circle-fill" style="color:#FFD700;"></i> Suitable for men & women</li>
+                        <li><i class="bi bi-check-circle-fill" style="color:#FFD700;"></i> Top notes: Citrus & floral</li>
+                        <li><i class="bi bi-check-circle-fill" style="color:#FFD700;"></i> Perfect gift option</li>
+                    </ul>
+                    <br>
+                    <button class="btn btn-warning btn-lg mt-3"><i class="bi bi-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="bootstrap.min.js"></script>
+</body>
+</html>
